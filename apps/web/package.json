@@ -14,7 +14,7 @@
   "license": "ISC",
   "packageManager": "pnpm@9.15.9",
   "dependencies": {
-    "@ai-sdk/anthropic": "^3.0.69",
+    "@ai-sdk/anthropic": "^4.0.0",
     "@ai-sdk/google": "^3.0.64",
     "@auth/core": "^0.41.3",
     "@fontsource/adwaita-sans": "^5.2.1",
