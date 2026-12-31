@@ -18,8 +18,8 @@ importers:
         specifier: ^0.41.3
         version: 0.41.3
       '@fontsource/adwaita-sans':
-        specifier: ^5.2.1
-        version: 5.3.1
+        specifier: ^6.0.0
+        version: 6.0.0
       '@radix-ui/react-avatar':
         specifier: ^1.1.11
         version: 1.3.7(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -217,8 +217,8 @@ packages:
   '@floating-ui/utils@0.2.13':
     resolution: {integrity: sha512-5dSoJ3TQsGLtUbvINWs/cpQv8VIzMF7s3axJYsYdhE7D8CFVwT60c3RTEuXZVCmwlIp36dqaeBQ5mvy4c0A2jg==}
 
-  '@fontsource/adwaita-sans@5.3.1':
-    resolution: {integrity: sha512-Wvd0qViCpxNMD23uJaaZGQCi1t7xGFy0uQwxbrQEu8S9gX9dPVfH7b/jAYgSaD0iJIWUKPtZJ9P+cG17jggN6A==}
+  '@fontsource/adwaita-sans@6.0.0':
+    resolution: {integrity: sha512-tn6tyGbfLpAuWMQ8JT6T3FeCChJCkfLzGntMxS0J5D6HPj+R5GoWN5k0ptyE+72oWnhw87TaJB38Z6EtkdGiJw==}
 
   '@img/colour@1.1.0':
     resolution: {integrity: sha512-Td76q7j57o/tLVdgS746cYARfSyxk8iEfRxewL9h4OMzYhbW4TAcppl0mT4eyqXddh6L/jwoM75mo7ixa/pCeQ==}
@@ -2023,7 +2023,7 @@ snapshots:
 
   '@floating-ui/utils@0.2.13': {}
 
-  '@fontsource/adwaita-sans@5.3.1': {}
+  '@fontsource/adwaita-sans@6.0.0': {}
 
   '@img/colour@1.1.0':
     optional: true
